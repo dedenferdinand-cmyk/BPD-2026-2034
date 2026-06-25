@@ -1,0 +1,6 @@
+{
+  "name": "Sistem DPT & Penjaringan Calon BPD Wargaluyu",
+  "description": "Sistem DPT dan Penjaringan Calon Anggota BPD Desa Wargaluyu Kecamatan Arjasari Kabupaten Bandung Periode 2026-2034",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
